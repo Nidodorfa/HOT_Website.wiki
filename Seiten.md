@@ -1,0 +1,9 @@
+-HOME: letzten 5 Nachrichten (NEWS); An der Seite FACEBOOK "Livestream" letzten 5 Posts
+-NEWS: Wie bei stol.it kurzer Text und ein Foto dann link mit "Mehr Anzeigen" auf Detailnews
+-DETAILNEWS?Art=x: Bei News angeklickter Artikel wird mit allen Elementen angezeigt
+-EVENTS: Alle Infos zu zukünftigen bzw. vergangenen Rennen (letztes Jahr)
+-EVENTDETAILS?Event=x: Alle Infos zum unter "EVENTS" ausgewälten Event
+-FOTOS: Alle Fotos mit Alben einbinden (FLICKR???)
+-ÜBER UNS: MIT Unterpunkten Mitglieder;Gründung;Ausschuss;Erfolge
+-?Gästebuch
+-?LOGIN
