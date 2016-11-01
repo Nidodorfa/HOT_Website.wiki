@@ -1,4 +1,4 @@
-HOT_USER: ID;Mitglied.ID;Login;Password;Group.ID;Aktiv;
+HOT_USER: ID;MITGLIED.ID;LOGIN;PASSWORD;Group.ID;Aktiv;
 HOT_LOG: ID;User.ID;Timestamp;
 HOT_USER_GROUPS: ID;Bezeichnung;Beschreibung;Aktiv
 HOT_MENUPUNKTE: ID;Bezeichnung(DE/IT;MAX 10 Zeichen);user_ins;date_ins;user_upd;date_upd;Aktiv;
